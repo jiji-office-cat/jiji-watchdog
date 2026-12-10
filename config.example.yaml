@@ -1,0 +1,18 @@
+# Watchlist for the Night-Shift Watchdog.
+# Copy to config.yaml and edit. Wallet addresses are read-only.
+
+# Coins to watch (CoinGecko ids) for the movers section.
+coins:
+  - solana
+  - bitcoin
+
+# Flag a coin when its 24h move is bigger than this (percent).
+threshold_pct: 5.0
+
+# Solana wallet addresses to watch (read-only, no signing). Needs API key.
+wallets:
+  # - <your Solana wallet address>
+
+# Solana token mints to due-diligence check. Needs API key.
+mints:
+  # - So11111111111111111111111111111111111111112
